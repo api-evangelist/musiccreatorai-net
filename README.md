@@ -66,11 +66,15 @@
 
 MusicCreatorAI.net provides an AI‑powered music creation platform that lets users arrange tracks by sections, render them with various AI models, and iteratively edit, extend, and remix compositions. The service offers a free tier with 151 sketch credits and paid plans for deeper studio features, supporting multiple genres, moods, and languages. It includes a Music Creator Protocol (MCP) server for programmatic access, detailed documentation, and a public llms.txt index of available models.
 
-**Areas:** Company · AI · Music · Platform · Creative · Automation
+**Areas:** Company · Artificial Intelligence · Music · Platform · Creative · Automation
 
 ## MusicCreatorAI.net on APIs.io
 
 Everything profiled for MusicCreatorAI.net is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/musiccreatorai-net/](https://apis.io/providers/musiccreatorai-net/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [Music Creator Protocol (MCP)](https://apis.io/apis/musiccreatorai-net/music-creator-protocol-mcp/) — Programmatic access to MusicCreatorAI.net via the Music MCP server, allowing track arrangement and rendering through supported AI models.
 
 ### Published properties
 
@@ -102,15 +106,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 21.8** — emerging · rubric 0.43.0 · scored 2026-12-25
+**Kin Score 23.8** — emerging · rubric 0.30.0 · scored 2026-12-27
 
 | Facet | Score |
 |---|---|
-| Discoverability | 55.0 |
+| Discoverability | 75.0 |
 | Contract quality | 0.0 |
 | Contract governance | 16.4 |
 | Operational transparency | 0.0 |
-| Developer ergonomics | 20.9 |
+| Developer ergonomics | 21.4 |
 | Access clarity | 48.5 |
 
 **Agent readiness 24.2** — agent-aware
@@ -143,16 +147,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Dns Aid Index | na |
 | Markdown Negotiation | na |
 | Unattended Agent Grants | na |
-| Oss Agent Tooling | na |
-| Cli | na |
-| Oss License Coverage | na |
-| Usage API | na |
-| MCP Registry Listing | na |
-| Model Metadata | na |
-| Per Operation Cost Declared | na |
-| Ratelimit Headers Declared | na |
 
-**Regulatory alignment 18.4** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 17.3** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/musiccreatorai-net/](https://apis.io/providers/musiccreatorai-net/).
 
